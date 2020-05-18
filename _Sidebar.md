@@ -1,4 +1,4 @@
-* home
-** [test1]
-** [test2]
-** [test3]
+* [[Home]]
+** [[test1]]
+** [[test2]]
+** [[test3]]
